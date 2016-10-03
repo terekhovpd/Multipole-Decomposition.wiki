@@ -1,1 +1,2 @@
-Matlab 2014b or newer should be used for this code. Thanks!
+System requirements:
+MATLAB 2014b or newer.
